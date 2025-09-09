@@ -1,0 +1,55 @@
+# -------------------------
+# Python
+# -------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+*.egg-info/
+*.egg
+*.log
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+*.env
+
+# Jupyter & IPython
+.ipynb_checkpoints
+*.ipynb
+
+# -------------------------
+# Streamlit
+# -------------------------
+.streamlit/secrets.toml  # keep your API keys local!
+.streamlit/*.log
+
+# -------------------------
+# IDE / Editor
+# -------------------------
+.vscode/
+.idea/
+*.iml
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# -------------------------
+# Project specific
+# -------------------------
+# Data dumps, logs, test outputs
+*.csv
+*.tsv
+*.log
+*.gz
+*.zip
+*.json
+
+# Exclude large datasets (upload separately if needed)
+data/
+logs/
+outputs/
